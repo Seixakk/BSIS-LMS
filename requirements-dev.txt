@@ -1,0 +1,2 @@
+# Optional browser verification with installed Microsoft Edge.
+playwright==1.65.2
